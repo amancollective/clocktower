@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clocktower: social media scheduling for agencies, with client approval built in</title>
+  <meta name="description" content="Clocktower is social media scheduling for agencies: a calendar per client, approval links clients use without an account, Facebook and Instagram publishing, reminders for everything else, an image library and monthly reports. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#FBF9FF">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Clocktower" width="200" height="48">
+    <nav><a href="app/">Try the demo</a><a href="https://github.com/amancollective/clocktower#install-it">Install</a><a href="https://github.com/amancollective/clocktower">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Every client's posts, on time. <em>And approved.</em></h1>
+      <p>Your clients' posts live in spreadsheets, approvals live in email threads, and the scheduler charges you for every profile. Clocktower puts every client on one calendar, sends each one a link to approve their posts, and publishes at the time. A post that isn't approved by its time is held back.</p>
+      <p class="cta"><a class="btn primary" href="app/">Try the demo</a><a class="btn" href="https://github.com/amancollective/clocktower#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Clocktower's calendar for the week of December 14 to 20 at a made-up agency with five clients. Three posts need attention: Priya at Bloom Florist asked for changes, a wreath post is waiting to be posted by hand on Pinterest, and a Peak Fitness post wasn't approved in time. Each day shows posts in the client's colour, with their platforms and whether they're approved, waiting or published.">
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>One calendar, every client</b>A week at a glance in each client's colour, with what needs you at the top.</li>
+        <li><b>Approval links with no login</b>Each client gets a link to approve posts, edit the words if you allow it, or ask for changes.</li>
+        <li><b>Publishes to Facebook and Instagram</b>Through Meta's own API, with your Page access tokens. Other platforms get a reminder to post by hand.</li>
+        <li><b>Library, import and reports</b>Images per client, a month of posts from a spreadsheet, and a monthly report page each client can open.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><b>Run Clocktower</b> on your own server, with Docker or on Render.</li>
+        <li><b>Add your clients</b> and connect their Facebook Pages and Instagram business accounts.</li>
+        <li><b>Write the posts and send them for approval.</b> Your client approves from the link, and Clocktower publishes at the time.</li>
+      </ol>
+<pre>docker run -d -p 8080:8080 -v clocktower-data:/data \
+  -e CLOCKTOWER_PASSWORD='choose-a-long-password' \
+  -e CLOCKTOWER_PUBLIC_URL='https://social.youragency.com' \
+  clocktower</pre>
+    </section>
+    <section class="card">
+      <h2>Careful with your clients' names</h2>
+      <p>When a client needs to approve, nothing goes out without their yes, and a post they didn't approve in time is held back rather than published. Changing an approved post sends it back for approval. Clocktower only publishes directly to Facebook and Instagram; for LinkedIn, TikTok, X, Threads and Pinterest it tells you when a post is due and gives you the words and the image.</p>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Clocktower is made by Aman Dudeja. To get it set up for your agency, with your clients' accounts connected, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Clocktower is open source under the GNU AGPL, version 3. The demo's agency, clients and posts are made up. Facebook and Instagram are trademarks of Meta, and the other platforms' names belong to their owners; Clocktower isn't made by any of them or connected with them.</footer>
+</body>
+</html>

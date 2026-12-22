@@ -1,0 +1,36 @@
+{
+  "name": "clocktower",
+  "version": "1.0.0",
+  "description": "Social media scheduling for agencies, with client approval built in. A calendar per client, approval links clients use without an account, Facebook and Instagram publishing, reminders for the platforms you post by hand, an image library and monthly reports. No per-profile fees, because you host it.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/clocktower",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/clocktower.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/clocktower/issues"
+  },
+  "keywords": [
+    "social-media",
+    "scheduling",
+    "agency",
+    "client-approval",
+    "facebook",
+    "instagram",
+    "content-calendar",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.js\""
+  }
+}

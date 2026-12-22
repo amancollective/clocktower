@@ -1,0 +1,36 @@
+name: Something's broken
+description: Clocktower isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - The calendar
+        - Approval links
+        - Publishing to Facebook or Instagram
+        - Posting by hand
+        - The image library
+        - Import
+        - Reports
+        - Running the server
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: Say what you expected Clocktower to do and what it did, and paste any error under the post. Never paste a Page access token or an approval link. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Docker on a VPS, 12 clients, Facebook and Instagram
